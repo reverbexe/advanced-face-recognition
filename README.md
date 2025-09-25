@@ -42,8 +42,8 @@ An advanced face recognition software built with Java and OpenCV, featuring mult
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/face-recognition-system.git
-   cd face-recognition-system
+   git clone https://github.com/reverbexe/advanced-face-recognition.git
+   cd advanced-face-recognition
    ```
 
 2. **Install Maven** (if not already installed):
@@ -63,7 +63,7 @@ An advanced face recognition software built with Java and OpenCV, featuring mult
 
 ### Option 2: Using JAR file
 
-1. Download the latest release JAR file from the [Releases](https://github.com/yourusername/face-recognition-system/releases) page.
+1. Download the latest release JAR file from the [Releases](https://github.com/reverbexe/advanced-face-recognition/releases) page.
 
 2. Run the application:
    ```bash
@@ -249,8 +249,8 @@ boolean valid = ImageUtils.isValidImageFile("image.jpg");
 
 ### Build Steps
 ```bash
-git clone https://github.com/yourusername/face-recognition-system.git
-cd face-recognition-system
+git clone https://github.com/reverbexe/advanced-face-recognition.git
+cd advanced-face-recognition
 mvn clean compile
 mvn package
 ```
@@ -293,8 +293,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Support
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/face-recognition-system/issues)
-- **Documentation**: [Wiki](https://github.com/yourusername/face-recognition-system/wiki)
+- **Issues**: [GitHub Issues](https://github.com/reverbexe/advanced-face-recognition/issues)
+- **Documentation**: [Wiki](https://github.com/reverbexe/advanced-face-recognition/wiki)
 - **Email**: support@facerecognition.com
 
 ## Changelog
